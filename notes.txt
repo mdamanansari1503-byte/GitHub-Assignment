@@ -1,0 +1,4 @@
+GitHub Assignment Notes
+- Student: MD AMAN
+- Repository: GitHub-Assignment
+- Topic: GitHub fundamentals, repositories, and file uploads.
